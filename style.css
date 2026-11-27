@@ -26,7 +26,7 @@
 }
 .but2{
     padding: 10px;
-    background-color: #abd649;
+    background-color:  #9fbd58;
     color: white;
     border: none;
     border-radius: 100px;
@@ -38,13 +38,120 @@
     border: none;
     border-radius: 8px;
     padding: 3px 5px;
-    left: 620px;
+    left: 625px;
+    color: white;
 }
+
 @media (max-width: 500px){
     .logo, .but1, .hot{
         display: none;
     }
     .but2{
         padding: 15px 25px;
+    }
+    .qq, .q-img, .q-soya{
+        display: none;
+    }
+    .q10{
+        display: block;
+        width: 100%;
+    }
+}
+.section1{
+    margin: auto;
+    max-width: 1200px;
+    /* background-color: url(./115\ 1.png); */
+}
+.sect1{
+    padding: 50px;
+}
+.q{
+    color:  #9fbd58;
+    font-size: 60px;
+    font-family: sans-serif;
+}
+.sect1 p{
+    color: gray;
+}
+.q-but1{
+    background-color: #9fbd58;
+    padding: 10px;
+    border: none;
+    border-radius: 100px;
+    color: white;
+    box-shadow: 1px 1px 10px rgb(115, 115, 240);
+}
+.q-but2{
+    border: 1px solid lightgray;
+    padding: 10px;
+    border-radius: 100px;
+}
+.q-img{
+    display: flex;
+    margin-top: -775px;
+    margin-left: 640px;
+}
+.q-soya{
+    position: relative;
+    background-color: rgba(128, 128, 128, 0.057);
+    width: 15px;
+    padding: 220px;
+    top: -350px;
+    left: 620px;
+    border-radius: 500px;
+}
+.qq{
+    background-color: rgba(255, 255, 255, 0.678);
+    width: 200px;
+    height: 50px;
+    border-radius: 10px;
+    padding: 30px;
+    display: flex;
+    margin-left: 500px;
+    margin-top: -100px;
+    position: relative;
+}
+.qq span{
+    color: gray;
+    font-size: 13px;
+}
+.qq h4{
+    margin-left: 5px;
+    margin-top: 5px;
+}
+.qq1-1{
+    width: 60px;
+    margin-top: 50px;
+    display: flex;
+    position: absolute;
+    left: 80px;
+}
+.q20{
+    display: none;
+}
+@media (max-width: 500px){
+    .section1{
+        width: 100%;
+    }
+    .q10{
+        display: none;
+    }
+    .q20{
+        display: block;
+        margin-top: 800px;
+        margin-left: -640px;
+    }
+    .qq100{
+        width: 50%;
+        left: 250px;
+    }
+    .q-img1{
+        width: 300px;
+    }
+    .q01{
+        font-size: 50px;
+    }
+    .q001{
+        padding-top: 50px;
     }
 }
