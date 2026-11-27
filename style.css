@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    padding: 30px;
+    margin: auto;
+    max-width: 1200px;
+}
+.logo1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: auto;
+}
+.logo{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+}
+.but1{
+    border: none;
+    background-color: white;
+}
+.but2{
+    padding: 10px;
+    background-color: #abd649;
+    color: white;
+    border: none;
+    border-radius: 100px;
+}
+.hot{
+    position: relative;
+    top: -55px;
+    background-color: rgba(255, 0, 0, 0.692);
+    border: none;
+    border-radius: 8px;
+    padding: 3px 5px;
+    left: 620px;
+}
+@media (max-width: 500px){
+    .logo, .but1, .hot{
+        display: none;
+    }
+    .but2{
+        padding: 15px 25px;
+    }
+}
