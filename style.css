@@ -112,14 +112,15 @@
 
 .q-img {
     display: flex;
-    margin-top: -775px;
-    margin-left: 640px;
+    margin-top: -780px;
+    margin-left: 650px;
 }
 
 .q-soya {
     position: relative;
-    background-color: rgba(128, 128, 128, 0.057);
-    width: 15px;
+    background-color: rgba(83, 83, 83, 0.163);
+    width: 30px;
+    height: 10px;
     padding: 220px;
     top: -350px;
     left: 620px;
@@ -172,7 +173,7 @@
     .q20 {
         display: block;
         margin-top: 800px;
-        margin-left: -640px;
+        margin-left: -660px;
     }
 
     .qq100 {
@@ -465,5 +466,95 @@
 
     .e17, .e15 {
         display: none;
+    }
+}
+.section4{
+    justify-content: space-between;
+    padding-top: 100px;
+    background-color: #F9FFF6;
+    border-radius: 20px;
+}
+.r{
+    margin: auto;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+}
+.r1-img1{
+    width: 160px;
+    margin-bottom: 18px;
+}
+.r1 p{
+    font-size: 13px;
+    color: gray;
+    margin: 0 0 25px 0;
+}
+.r1-img2{
+    width: 140px;
+}
+.r2 h1{
+    font-size: 18px;
+    margin: 0 0 22px 0;
+}
+.r p{
+    font-size: 14px;
+    color: gray;
+    margin: 0 0  15px 0;
+}
+.r-email{
+    display: flex;
+    margin: 18px 0 20px 0;
+}
+.r-email input{
+    padding: 10px 15px;
+    border: 1px solid gray;
+    border-right: none;
+    border-radius: 8px 0 0 8px;
+    font-size: 13px;
+    background-color: #F9FFF6;
+}
+.r-email button{
+    background-color: #8BAC3E;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 0 8px 8px 0;
+    font-weight: bold;
+    font-size: 13px;
+}
+.r-poyon{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.r-poyon img{
+    width: 18px;
+    margin-top: -10px;
+}
+.r-email p{
+    font-size: 14px;
+    color: #333333;;
+    margin: 0;
+}
+.a{
+    display: none;
+}
+@media (max-width: 500px){
+    .section4{
+        display: none;
+    }
+    .a{
+        display: block;
+        background-color: white;
+        display: flex;
+        justify-content: space-between;
+        text-align: center;
+    }
+    .a1{
+        margin-left: 20px;
+    }
+    .a2{
+        margin-right: 20px;
     }
 }
