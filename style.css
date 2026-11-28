@@ -57,7 +57,7 @@
     }
 
     .but2 {
-        padding: 15px 25px;
+        padding: 15px 10px;
     }
 
     .qq,
@@ -185,7 +185,7 @@
     }
 
     .q01 {
-        font-size: 50px;
+        font-size: 40px;
     }
 
     .q001 {
@@ -197,11 +197,12 @@
     margin: auto;
     max-width: 1200px;
     padding-top: 100px;
+    height: 500px;
 }
 
 .w-main {
     font-family: sans-serif;
-    padding-left: 80px;
+    padding-left: 60px;
 }
 
 .w-h1 {
@@ -280,7 +281,7 @@
     justify-content: flex-end;
     gap: 15px;
     margin-top: 25px;
-    padding-right: 110px;
+    padding-right: 30px;
 }
 
 .w-btn {
@@ -332,5 +333,8 @@
     .w-btns {
         justify-content: center;
         padding-right: 0;
+    }
+    .section2{
+        padding-top: 400px;
     }
 }
